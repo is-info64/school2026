@@ -16,7 +16,7 @@ int main() {
 	//std::cout << b; // error, undeclared in this scope
 }
 
-int mul(int a=3, int b=8) {
+int mul(int a, int b) {
 	int res = 0;
 	for(int i = 0; i < b; ++i) {
 		res += a;
